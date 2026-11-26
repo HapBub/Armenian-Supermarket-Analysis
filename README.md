@@ -28,6 +28,8 @@ The project focuses on two supermarket chains:
 
 - **Tsiran:** [tsiran.am](https://tsiran.am/hy/)
 - **Yerevan City:** [yerevan-city.am](https://www.yerevan-city.am/)
+  
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/a39028a3-c8ce-4bb3-ac82-7d240c03ce48" />
 
 Product information was collected through browser automation and subsequently stored in CSV files for analysis.
 
