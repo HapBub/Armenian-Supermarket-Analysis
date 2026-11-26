@@ -1,22 +1,26 @@
 # Armenian Supermarket Analysis
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HapBub/Armenian-Supermarket-Analysis/blob/main/Supermarket_Analysis.ipynb)
+
 A comparative data analysis project exploring pricing strategies, product discounts, and market patterns across two major Armenian supermarket chains: **Tsiran** and **Yerevan City**.
 
 The project combines web scraping, data preprocessing, statistical analysis, and visualization to investigate differences in product pricing and promotional strategies.
 
-## 📌 Overview
+## 📌 Research Question & Overview
 
-The objective of this project is to examine how two Armenian supermarket chains approach product pricing and discounts, and to identify which offers better value across different product categories.
+**How do Tsiran and Yerevan City differ in their pricing and discount strategies, and what patterns can be identified across product categories?**
 
-Using Python and several data science libraries, we collected and analyzed product information from both supermarkets, focusing on:
+The objective is to examine how these two Armenian supermarket chains approach product pricing and discounts, and to identify which offers comparatively better value across different product categories.
+
+The analysis focuses on:
 
 - Product prices and discount percentages
 - Differences in pricing strategies
 - Product categories and catalog distributions
-- Branded versus non-branded products
+- Branded versus private-label products
 - Relationships between product size, price, and discounts
 
-The analysis aims to provide insights into consumer value and competitive pricing strategies in the Armenian retail market.
+The project aims to provide insights into consumer value and competitive pricing patterns in the Armenian retail market.
 
 ## 🛒 Data Sources
 
@@ -25,7 +29,7 @@ The project focuses on two supermarket chains:
 - **Tsiran:** [tsiran.am](https://tsiran.am/hy/)
 - **Yerevan City:** [yerevan-city.am](https://www.yerevan-city.am/)
 
-The original data was collected through browser automation and subsequently stored in CSV files for analysis.
+Product information was collected through browser automation and subsequently stored in CSV files for analysis.
 
 ### Dataset Overview
 
@@ -45,6 +49,14 @@ The resulting dataset contains information about:
 - Catalog information
 
 *Note: The datasets represent snapshots of the websites at the time of collection. Prices and product availability may change.*
+
+### Data Use & Scraping Etiquette
+
+This project was developed for educational and research purposes. Product information and prices were collected from publicly accessible supermarket websites.
+
+The collected data should be treated as historical snapshots rather than live commercial information. Website content, product descriptions, and other associated materials remain the property of their respective owners.
+
+Before redistributing the collected datasets, users should review the supermarkets' applicable terms of use and any relevant restrictions on automated access and data reuse.
 
 ## 🛠️ Technologies & Libraries
 
@@ -120,33 +132,48 @@ The project includes:
 
 The analysis revealed several interesting patterns:
 
-- **Tsiran generally had lower product prices**, making it comparatively affordable across much of the analyzed selection.
-- **Yerevan City offered more discounts**, with approximately 8% of its products discounted, compared with approximately 6% for Tsiran.
-- Yerevan City demonstrated a higher overall discount percentage, suggesting a more extensive promotional strategy.
-- Both supermarkets concentrated many discounts around popular product categories, although their promotional patterns differed.
-- Tsiran had a higher proportion of private-label products than Yerevan City.
-- The relationship between product prices and discount percentages was not particularly strong or consistent.
-- Product size, price, and discounts revealed additional patterns, although some unusual values required further investigation.
+**1. Tsiran generally had lower product prices.**
 
-These findings describe the collected product data and should not be interpreted as definitive conclusions about the supermarkets' overall pricing strategies.
-
-## 📊 Visualizations
-
-The project's visualizations are stored separately to keep the main Jupyter notebook smaller and easier to navigate.
-
-Selected visualizations can be displayed here:
-
-<!-- Add your visualization images below. Example:
+Tsiran appeared comparatively more affordable across much of the analyzed product selection.
 
 ![Supermarket Price Comparison](images/price_comparison.png)
 
+**2. Yerevan City offered discounts on a larger proportion of its products.**
+
+Approximately 8% of Yerevan City's analyzed products were discounted, compared with approximately 6% for Tsiran.
+
 ![Discount Distribution](images/discount_distribution.png)
+
+**3. The supermarkets demonstrated different product-category and promotional patterns.**
+
+Their discount distributions varied across categories, suggesting differences in how promotions were distributed throughout their product selections.
 
 ![Category Distribution](images/category_distribution.png)
 
--->
+**4. Tsiran had a higher proportion of private-label products.**
 
-See the `images/` directory for the complete collection of project visualizations.
+This represents another notable difference in the composition of the two supermarkets' analyzed product selections.
+
+Additional analysis also suggested that the relationship between product prices and discount percentages was not particularly strong or consistent.
+
+These findings describe the collected product data and should not be interpreted as definitive conclusions about the supermarkets' overall pricing strategies.
+
+## 📊 Additional Visualizations
+
+The project's visualizations are stored separately to keep the main Jupyter notebook smaller and easier to navigate.
+
+See the `images/` directory for the complete collection of project visualizations, including price comparisons, discount distributions, category analysis, and statistical plots.
+
+## ⚠️ Limitations
+
+Several limitations should be considered when interpreting the results:
+
+- **Snapshot-based data:** The datasets represent information collected at particular points in time and may not reflect current prices or availability.
+- **Unequal dataset sizes:** The two supermarkets have different numbers of analyzed products, which can affect direct comparisons.
+- **Product comparability:** Products may differ in brand, packaging, size, and other characteristics, making some price comparisons less straightforward.
+- **Web scraping reliability:** Website structures and dynamically loaded content may change, potentially affecting the scraping implementation.
+- **Data quality:** Some product records contained inconsistent or suspicious values that required cleaning and interpretation.
+- **Scope of analysis:** The findings are based on the collected product listings and do not necessarily represent the supermarkets' complete inventories or overall business strategies.
 
 ## 📁 Project Structure
 
@@ -154,19 +181,20 @@ See the `images/` directory for the complete collection of project visualization
 Armenian-Supermarket-Analysis/
 │
 ├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
 ├── Supermarket_Analysis.ipynb
 │
 ├── data/
 │   ├── tsiran.csv
 │   └── city.csv
 │
-├── images/
-│   ├── price_comparison.png
-│   ├── discount_distribution.png
-│   ├── category_distribution.png
-│   └── ...
-│
-└── requirements.txt
+└── images/
+    ├── price_comparison.png
+    ├── discount_distribution.png
+    ├── category_distribution.png
+    └── ...
 ```
 
 ## 🚀 Getting Started
@@ -205,6 +233,8 @@ jupyter notebook
 
 5. Open `Supermarket_Analysis.ipynb` and run the analysis cells.
 
+Alternatively, use the **Open in Colab** badge at the top of this README to open the notebook in Google Colab.
+
 ### Important Notes
 
 - The main analysis uses previously collected CSV files, so running the notebook does not require scraping the websites again.
@@ -223,6 +253,15 @@ This project provided practical experience with:
 - Identifying outliers and investigating data quality issues
 - Communicating analytical findings through visualization
 
+## 👥 Team & Contributions
+
+**Project collaborators:**
+- Ani Sahakyan
+- Elen Karamyan
+- HapBub
+
+**My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
+
 ## 📚 Additional Resources
 
 - [Tsiran Official Website](https://tsiran.am/hy/)
@@ -231,4 +270,4 @@ This project provided practical experience with:
 
 ---
 
-*Developed as a practical data analysis project exploring the Armenian retail market.*
+*Developed as a collaborative educational project exploring pricing and promotional patterns in the Armenian retail market.*
