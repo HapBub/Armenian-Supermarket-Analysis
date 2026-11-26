@@ -258,7 +258,7 @@ This project provided practical experience with:
 **Project collaborators:**
 - Ani Sahakyan
 - Elen Karamyan
-- HapBub
+- Davit Meliksetyan
 
 **My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
 
