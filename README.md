@@ -1,10 +1,16 @@
 # Armenian Supermarket Analysis
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HapBub/Armenian-Supermarket-Analysis/blob/main/Supermarket_Analysis.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YnYVSOrw_RrsWQ-sS8FPYRD50dllmout?usp=sharing)
 
 A comparative data analysis project exploring pricing strategies, product discounts, and market patterns across two major Armenian supermarket chains: **Tsiran** and **Yerevan City**.
 
 The project combines web scraping, data preprocessing, statistical analysis, and visualization to investigate differences in product pricing and promotional strategies.
+
+<p align="center">
+  <img src="resources/supermarket_logo.png"
+       alt="Tsiran and Yerevan City logos"
+       width="450">
+</p>
 
 ## 📌 Research Question & Overview
 
@@ -180,23 +186,19 @@ Several limitations should be considered when interpreting the results:
 ## 📁 Project Structure
 
 ```text
-Armenian-Supermarket-Analysis/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-├── requirements.txt
-├── Supermarket_Analysis.ipynb
-│
 ├── data/
 │   ├── tsiran.csv
 │   └── city.csv
 │
-└── images/
-    ├── price_comparison.png
-    ├── discount_distribution.png
-    ├── category_distribution.png
-    └── ...
+├── images/
+│   ├── price_comparison.png
+│   ├── discount_distribution.png
+│   ├── category_distribution.png
+│   └── ...
+│
+└── resources/
+    ├── supermarket_logo.png
+    └── team_logo.png
 ```
 
 ## 🚀 Getting Started
@@ -261,8 +263,14 @@ This project provided practical experience with:
 - Ani Sahakyan
 - Elen Karamyan
 - Davit Meliksetyan
-
+  
 **My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
+
+<p align="center">
+  <img src="resources/team_logo.png"
+       alt="Project team logo"
+       width="180">
+</p>
 
 ## 📚 Additional Resources
 
