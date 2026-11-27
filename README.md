@@ -2,8 +2,6 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1idutznxWlzhCsyVDh6rNjw_iJooy3AzU?usp=sharing)
 
-[![View Presentation](https://img.shields.io/badge/Canva-View%20Presentation-00C4CC?logo=canva&logoColor=white)](https://canva.link/572gpoed269k5y9)
-
 A comparative data analysis project exploring pricing strategies, product discounts, and market patterns across two major Armenian supermarket chains: **Tsiran** and **Yerevan City**.
 
 The project combines web scraping, data preprocessing, statistical analysis, and visualization to investigate differences in product pricing and promotional strategies.
@@ -242,6 +240,7 @@ This project provided practical experience with:
 
 **My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
 
+[![View Presentation](https://img.shields.io/badge/Canva-View%20Presentation-00C4CC?logo=canva&logoColor=white)](https://canva.link/572gpoed269k5y9)
 ---
 
 *Developed as a collaborative educational project exploring pricing and promotional patterns in the Armenian retail market.*
