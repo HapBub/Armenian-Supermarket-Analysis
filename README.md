@@ -1,16 +1,12 @@
 # Armenian Supermarket Analysis
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YnYVSOrw_RrsWQ-sS8FPYRD50dllmout?usp=sharing)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1idutznxWlzhCsyVDh6rNjw_iJooy3AzU?usp=sharing)
 
 A comparative data analysis project exploring pricing strategies, product discounts, and market patterns across two major Armenian supermarket chains: **Tsiran** and **Yerevan City**.
 
 The project combines web scraping, data preprocessing, statistical analysis, and visualization to investigate differences in product pricing and promotional strategies.
 
-<p align="center">
-  <img src="resources/supermarket_logo.png"
-       alt="Tsiran and Yerevan City logos"
-       width="450">
-</p>
+---
 
 ## 📌 Research Question & Overview
 
@@ -34,16 +30,18 @@ The project focuses on two supermarket chains:
 
 - **Tsiran:** [tsiran.am](https://tsiran.am/hy/)
 - **Yerevan City:** [yerevan-city.am](https://www.yerevan-city.am/)
-  
+
 Product information was collected through browser automation and subsequently stored in CSV files for analysis.
 
 ### Dataset Overview
 
-| Supermarket | Initial Records | Final Records |
-|---|---:|---:|
-| Tsiran | 8,020 | 7,232 |
-| Yerevan City | 27,346 | 20,496 |
-| **Combined** | **35,366** | **27,728** |
+After preprocessing and cleaning, the datasets contain:
+
+| Supermarket | Final Records |
+|---|---:|
+| Tsiran | 6,865 |
+| Yerevan City | 16,524 |
+| **Combined** | **23,389** |
 
 The resulting dataset contains information about:
 
@@ -90,7 +88,7 @@ The scraping process involved:
 - Switching between product pages and scrolling through listings
 - Extracting product information into structured datasets
 
-The scraping implementation is included for demonstration and project integrity. The notebook uses previously collected CSV snapshots for the main analysis.
+The scraping implementation is included for demonstration and project integrity. The main analysis uses previously collected CSV snapshots.
 
 ### 2. Data Preprocessing
 
@@ -106,7 +104,7 @@ The preprocessing stage included:
 - Reconstructing original prices and discount percentages
 - Identifying and correcting suspicious measurement values
 
-After preprocessing, the two datasets were combined into a single dataset containing **27,728 product records**.
+After preprocessing, the two datasets were combined into a single dataset containing **23,389 product records**.
 
 ### 3. Statistical Analysis
 
@@ -136,39 +134,16 @@ The project includes:
 
 ## 💡 Key Findings
 
-The analysis revealed several interesting patterns:
+The analysis explored several patterns in the collected product data:
 
-**1. Tsiran generally had lower product prices.**
+1. **Price differences:** Comparing product prices across the two supermarket chains to identify differences in affordability.
+2. **Discount strategies:** Examining the proportion of discounted products and how promotional offers are distributed.
+3. **Product categories:** Investigating differences in product-category distributions and promotional patterns.
+4. **Private-label products:** Comparing the representation of private-label products in each supermarket's catalog.
 
-Tsiran appeared comparatively more affordable across much of the analyzed product selection.
-
-![Supermarket Price Comparison](images/price_comparison.png)
-
-**2. Yerevan City offered discounts on a larger proportion of its products.**
-
-Approximately 8% of Yerevan City's analyzed products were discounted, compared with approximately 6% for Tsiran.
-
-![Discount Distribution](images/discount_distribution.png)
-
-**3. The supermarkets demonstrated different product-category and promotional patterns.**
-
-Their discount distributions varied across categories, suggesting differences in how promotions were distributed throughout their product selections.
-
-![Category Distribution](images/category_distribution.png)
-
-**4. Tsiran had a higher proportion of private-label products.**
-
-This represents another notable difference in the composition of the two supermarkets' analyzed product selections.
-
-Additional analysis also suggested that the relationship between product prices and discount percentages was not particularly strong or consistent.
+Additional analysis examined the relationships between product prices, sizes, and discount percentages.
 
 These findings describe the collected product data and should not be interpreted as definitive conclusions about the supermarkets' overall pricing strategies.
-
-## 📊 Additional Visualizations
-
-The project's visualizations are stored separately to keep the main Jupyter notebook smaller and easier to navigate.
-
-See the `images/` directory for the complete collection of project visualizations, including price comparisons, discount distributions, category analysis, and statistical plots.
 
 ## ⚠️ Limitations
 
@@ -184,20 +159,20 @@ Several limitations should be considered when interpreting the results:
 ## 📁 Project Structure
 
 ```text
-├── data/
-│   ├── tsiran.csv
-│   └── city.csv
+Armenian-Supermarket-Analysis/
 │
-├── images/
-│   ├── price_comparison.png
-│   ├── discount_distribution.png
-│   ├── category_distribution.png
-│   └── ...
+├── resources/
+│   ├── supermarket_logo.png
+│   └── team_logo.png
 │
-└── resources/
-    ├── supermarket_logo.png
-    └── team_logo.png
+├── .gitignore
+├── LICENSE
+├── README.md
+├── Supermarket_Analysis.ipynb
+└── data.zip
 ```
+
+The `data.zip` archive contains the datasets used in the analysis.
 
 ## 🚀 Getting Started
 
@@ -225,7 +200,7 @@ git clone https://github.com/HapBub/Armenian-Supermarket-Analysis.git
 cd Armenian-Supermarket-Analysis
 ```
 
-3. Make sure the CSV files are located inside the `data/` directory.
+3. Extract `data.zip` into a `data/` directory, making sure the CSV files are available to the notebook.
 
 4. Launch Jupyter Notebook:
 
@@ -235,7 +210,7 @@ jupyter notebook
 
 5. Open `Supermarket_Analysis.ipynb` and run the analysis cells.
 
-Alternatively, use the **Open in Colab** badge at the top of this README to open the notebook in Google Colab.
+Alternatively, use the **Open in Colab** badge at the top of this README to open the notebook in Google Colab. Make sure the datasets are available in the environment and update the file paths if necessary.
 
 ### Important Notes
 
@@ -258,23 +233,18 @@ This project provided practical experience with:
 ## 👥 Team & Contributions
 
 **Project collaborators:**
+
 - Ani Sahakyan
 - Elen Karamyan
 - Davit Meliksetyan
-  
-**My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
 
-<p align="center">
-  <img src="resources/team_logo.png"
-       alt="Project team logo"
-       width="180">
-</p>
+**My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
 
 ## 📚 Additional Resources
 
 - [Tsiran Official Website](https://tsiran.am/hy/)
 - [Yerevan City Official Website](https://www.yerevan-city.am/)
-- [Project Presentation](https://www.canva.com/design/DAGStFMj45E/ZsYKANJ1YmZiXy10tSdTeA/edit?utm_content=DAGStFMj45E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Project Presentation](https://canva.link/572gpoed269k5y9)
 
 ---
 
