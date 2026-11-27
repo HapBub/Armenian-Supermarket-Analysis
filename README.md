@@ -1,6 +1,7 @@
 # Armenian Supermarket Analysis
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1idutznxWlzhCsyVDh6rNjw_iJooy3AzU?usp=sharing)
+
 [![View Presentation](https://img.shields.io/badge/Canva-View%20Presentation-00C4CC?logo=canva&logoColor=white)](https://canva.link/572gpoed269k5y9)
 
 A comparative data analysis project exploring pricing strategies, product discounts, and market patterns across two major Armenian supermarket chains: **Tsiran** and **Yerevan City**.
@@ -240,12 +241,6 @@ This project provided practical experience with:
 - Davit Meliksetyan
 
 **My contribution:** Led the data analysis, including data preprocessing, statistical exploration, visualization, and interpretation of findings.
-
-## 📚 Additional Resources
-
-- [Tsiran Official Website](https://tsiran.am/hy/)
-- [Yerevan City Official Website](https://www.yerevan-city.am/)
-- [Project Presentation](https://canva.link/572gpoed269k5y9)
 
 ---
 
